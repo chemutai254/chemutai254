@@ -34,7 +34,7 @@ I perform ETL, EDA, data preprocessing, visualization, feature engineering, mach
 
 ## Location
 
-- ![Location]() Nairobi, Kenya
+- :round_pushpin: Nairobi, Kenya
 ## GitHub Badges
 
 - GitHub Profile Stats
