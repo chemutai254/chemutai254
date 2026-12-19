@@ -8,7 +8,7 @@
 
 👋 Hello, I am **Nancy Chemutai** (@chemutai254)
 
-Data Scientist with 1+ years of experience, leveraging data and machine learning to drive operational efficiency. Transforming complex datasets into actionable insights. Specializing in machine learning, predictive modelling, and data storytelling across fintech, health, and e-commerce domains.
+Data Scientist with 3+ years of experience, leveraging data and machine learning to drive operational efficiency. Transforming complex datasets into actionable insights. Specializing in machine learning, predictive modelling, and data storytelling across fintech, health, and e-commerce domains.
 
 I perform ETL, EDA, data preprocessing, visualization, feature engineering, machine learning modeling, and deployment to turn business challenges into measurable outcomes.
 
@@ -30,6 +30,7 @@ I perform ETL, EDA, data preprocessing, visualization, feature engineering, mach
 
 - 📧 Email: nancy.chemutai254@gmail.com
 - 🌐 GitHub: https://github.com/chemutai254
+- ![Portfolio](portfolio-icon.svg): https://www.datascienceportfol.io/NancyChemutai
 
 ## Location
 
