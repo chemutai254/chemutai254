@@ -19,7 +19,6 @@ I perform ETL, EDA, data preprocessing, visualization, feature engineering, mach
 - Data storytelling
 - Feature engineering
 - Model deployment
-- Fintech, health, and e-commerce analytics
 
 ## Programming Languages & Libraries
 
