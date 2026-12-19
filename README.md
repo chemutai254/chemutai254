@@ -30,7 +30,7 @@ I perform ETL, EDA, data preprocessing, visualization, feature engineering, mach
 
 - 📧 Email: nancy.chemutai254@gmail.com
 - 🌐 GitHub: https://github.com/chemutai254
-- ![Portfolio](portfolio-icon.svg): https://www.datascienceportfol.io/NancyChemutai
+- <i class="fas fa-briefcase"></i> Portfolio: datascienceportfol.io/NancyChemutai
 
 ## Location
 
