@@ -25,7 +25,7 @@ I perform ETL, EDA, data preprocessing, visualization, feature engineering, mach
 
 - **Languages**: Python | Bash / Shell
 - **Databases**: SQL | PostgreSQL
-- **Visualization**: Matplotlib | Seaborn | Plotly
+- **Visualization**: Matplotlib | Seaborn | Plotly | Advanced Excel
 - **Machine Learning**: Pandas | NumPy | Scikit-Learn | PyTorch | TensorFlow
 - **Version Control**: Git
 
