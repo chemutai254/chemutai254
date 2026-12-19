@@ -23,8 +23,11 @@ I perform ETL, EDA, data preprocessing, visualization, feature engineering, mach
 
 ## Programming Languages & Libraries
 
-- **Languages**: Python | SQL | JavaScript | Bash / Shell
-- **Libraries/Tools**: Pandas | NumPy | Scikit-Learn | TensorFlow | PyTorch | Matplotlib/Seaborn | Plotly | XGBoost/LightGBM | Git
+- **Languages**: Python | Bash / Shell
+- **Databases**: SQL | PostgreSQL
+- **Visualization**: Matplotlib | Seaborn | Plotly
+- **Machine Learning**: Pandas | NumPy | Scikit-Learn | PyTorch | TensorFlow
+- **Version Control**: Git
 
 ## Contact
 
